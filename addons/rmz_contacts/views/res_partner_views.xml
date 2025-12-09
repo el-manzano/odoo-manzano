@@ -1,0 +1,16 @@
+<odoo>
+
+    <record id="view_rmz_res_partner_list" model="ir.ui.view">
+        <field name="name">rmz.res.partner.list</field>
+        <field name="model">res.partner</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="email"/>
+                <field name="phone"/>
+                <field name="category_id"/>
+            </list>
+        </field>
+    </record>
+
+</odoo>

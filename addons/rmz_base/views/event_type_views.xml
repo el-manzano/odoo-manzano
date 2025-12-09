@@ -1,0 +1,46 @@
+<odoo>
+
+    <record id="view_rmz_event_type_list" model="ir.ui.view">
+        <field name="name">rmz.event.type.list</field>
+        <field name="model">rmz.event.type</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="is_spiritual_event"/>
+                <field name="prohibits_secular_activities"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_rmz_event_type_form" model="ir.ui.view">
+        <field name="name">rmz.event.type.form</field>
+        <field name="model">rmz.event.type</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="code"/>
+                        <field name="active"/>
+                    </group>
+                    <group string="Política base">
+                        <field name="is_spiritual_event"/>
+                        <field name="prohibits_secular_activities"/>
+                    </group>
+                    <group>
+                        <field name="description"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_rmz_event_type" model="ir.actions.act_window">
+        <field name="name">Tipos de evento (RMZ)</field>
+        <field name="res_model">rmz.event.type</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>

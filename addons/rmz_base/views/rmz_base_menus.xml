@@ -1,0 +1,22 @@
+<odoo>
+
+    <menuitem id="menu_rmz_root" name="Recinto El Manzano" sequence="10"/>
+
+    <menuitem id="menu_rmz_catalogs"
+              name="Catálogos"
+              parent="menu_rmz_root"
+              sequence="10"/>
+
+    <menuitem id="menu_rmz_resource_types"
+              name="Tipos de recurso"
+              parent="menu_rmz_catalogs"
+              action="action_rmz_resource_type"
+              sequence="10"/>
+
+    <menuitem id="menu_rmz_event_types"
+              name="Tipos de evento"
+              parent="menu_rmz_catalogs"
+              action="action_rmz_event_type"
+              sequence="20"/>
+
+</odoo>
